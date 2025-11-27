@@ -1,0 +1,33 @@
+{
+  "files.exclude": {
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/.DS_Store": true,
+    "**/Thumbs.db": true,
+    "Icon.bmp": true,
+    "Icon.ico": true,
+    "Monogame.csproj": true,
+    "Monogame.sln": true,
+    "app.manifest": true,
+    "obj": true,
+    "bin": true,
+    ".vscode": true,
+    ".config": true,
+    ".editorconfig": true,
+    "Content": true
+  },
+  "hide-files.files": [
+    "Icon.bmp",
+    "Icon.ico",
+    "Monogame.csproj",
+    "Monogame.sln",
+    "app.manifest",
+    "obj",
+    "bin",
+    ".vscode",
+    ".config",
+    ".editorconfig",
+    "Content"
+  ]
+}

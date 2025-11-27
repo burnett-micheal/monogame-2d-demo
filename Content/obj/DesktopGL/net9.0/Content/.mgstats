@@ -1,0 +1,2 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"C:/CodeStuff/Monogame/Content/DebugFont.spritefont","C:/CodeStuff/Monogame/Content/bin/DesktopGL/Content/DebugFont.xnb","FontDescriptionProcessor","SpriteFontContent",488,37913,0.1591136

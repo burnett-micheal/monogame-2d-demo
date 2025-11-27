@@ -1,0 +1,5 @@
+C:\CodeStuff\Monogame\bin\Release\net9.0\win-x64\publish\Monogame.pdb
+C:\CodeStuff\Monogame\bin\Release\net9.0\win-x64\publish\Content/DebugFont.xnb
+C:\CodeStuff\Monogame\bin\Release\net9.0\win-x64\publish\openal.dll
+C:\CodeStuff\Monogame\bin\Release\net9.0\win-x64\publish\SDL2.dll
+C:\CodeStuff\Monogame\bin\Release\net9.0\win-x64\publish\Monogame.exe
